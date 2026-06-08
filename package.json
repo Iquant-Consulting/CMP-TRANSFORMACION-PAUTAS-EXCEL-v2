@@ -1,0 +1,96 @@
+{
+  "name": "transformacion-masiva",
+  "version": "1.0.3",
+  "description": "Aplicación para transformar Excel a formularios XML de Dynamic Forms",
+  "main": "main.js",
+  "license": "MIT",
+  "author": "IquantConsulting",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --x64",
+    "build:portable": "electron-builder --win portable --x64",
+    "build:installer": "electron-builder --win nsis --x64",
+    "build:dir": "electron-builder --win --x64 --dir"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.16",
+    "exceljs": "^4.4.0",
+    "jszip": "^3.10.1",
+    "readable-stream": "^4.5.2",
+    "xml-js": "^1.6.11",
+    "xml2js": "^0.6.2"
+  },
+  "devDependencies": {
+    "electron": "^36.4.0",
+    "electron-builder": "^26.0.12",
+    "electron-reload": "^2.0.0-alpha.1"
+  },
+  "build": {
+    "appId": "com.iquantconsulting.exceltransformacion",
+    "productName": "Excel Transformación Dynamic Forms",
+    "directories": {
+      "buildResources": "assets",
+      "output": "dist"
+    },
+    "asarUnpack": [
+      "node_modules/**/*"
+    ],
+    "files": [
+      "**/*",
+      "!**/*.map",
+      "!.git/**",
+      "!dist/**"
+    ],
+    "extraResources": [
+      {
+        "from": "assets",
+        "to": "assets",
+        "filter": [
+          "**/*"
+        ]
+      },
+      {
+        "from": "historico",
+        "to": "historico",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ],
+    "forceCodeSigning": false,
+    "win": {
+      "icon": "assets/icono.ico",
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "${productName}-${version}-${arch}.${ext}",
+      "requestedExecutionLevel": "asInvoker"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "allowElevation": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Excel Transformación CMP",
+      "installerIcon": "assets/icono.ico",
+      "uninstallerIcon": "assets/icono.ico",
+      "installerHeaderIcon": "assets/icono.ico",
+      "deleteAppDataOnUninstall": false
+    },
+    "portable": {
+      "artifactName": "${productName}-${version}-portable.${ext}"
+    }
+  }
+}

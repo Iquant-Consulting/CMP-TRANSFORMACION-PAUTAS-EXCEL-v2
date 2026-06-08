@@ -1,0 +1,7 @@
+# .gitignore
+node_modules/
+dist/
+.env
+*.log
+# Archivo de prueba con datos del cliente
+20251103_105426.csv

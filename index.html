@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transformar Excel en Dynamic Form v1.1 - CMP</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f4f8;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #003366;
+      color: white;
+      padding: 1em;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.5em;
+    }
+    header span {
+      font-weight: bold;
+    }
+    .container {
+      padding: 1em 2em;
+    }
+    .controls {
+      margin-bottom: 1em;
+    }
+    .controls button, .controls input[type="number"] {
+      margin-right: 1em;
+      padding: 0.5em 1em;
+      font-size: 1em;
+      border-radius: 6px;
+      border: 1px solid #003366;
+      background-color: white;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+    .controls button:hover {
+      background-color: #003366;
+      color: white;
+    }
+    
+    /* 🆕 ESTILOS PARA CONTADORES */
+    .contadores-container {
+      display: flex;
+      gap: 15px;
+      margin: 20px 0;
+      padding: 15px;
+      background: white;
+      border-radius: 8px;
+      border-left: 4px solid #003366;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    
+    .contador {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 10px 20px;
+      background: #f8f9fa;
+      border-radius: 6px;
+      min-width: 120px;
+    }
+    
+    .contador-numero {
+      font-size: 36px;
+      font-weight: bold;
+      color: #003366;
+      line-height: 1;
+    }
+    
+    .contador-procesados .contador-numero {
+      color: #28a745;
+    }
+    
+    .contador-errores .contador-numero {
+      color: #dc3545;
+    }
+    
+    .contador-label {
+      font-size: 11px;
+      color: #666;
+      text-transform: uppercase;
+      margin-top: 8px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+    
+    /* 🆕 BOTÓN DE FILTRO */
+    #filtrar-errores {
+      background-color: #007bff;
+      color: white;
+      border: 1px solid #007bff;
+    }
+    
+    #filtrar-errores:hover {
+      background-color: #0056b3;
+      border-color: #0056b3;
+    }
+    
+    #filtrar-errores.activo {
+      background-color: #dc3545;
+      border-color: #dc3545;
+    }
+    
+    #procesar-todos {
+      background-color: #28a745;
+      color: white;
+      border: 1px solid #28a745;
+    }
+    
+    #procesar-todos:hover {
+      background-color: #218838;
+      border-color: #218838;
+    }
+    
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    th, td {
+      padding: 0.75em;
+      text-align: left;
+      border-bottom: 1px solid #ccc;
+    }
+    thead {
+      background-color: #003366;
+      color: white;
+    }
+    tr:nth-child(even) {
+      background-color: #f2f2f2;
+    }
+    tr:hover {
+      background-color: #e8f4ff;
+    }
+    
+    /* 🆕 Resaltar filas con error */
+    .fila-error td:nth-child(3) {
+      color: #dc3545;
+      font-weight: bold;
+    }
+    
+    .icon-btn {
+      font-size: 1.2em;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 5px;
+      transition: transform 0.2s;
+    }
+    
+    .icon-btn:hover {
+      transform: scale(1.2);
+    }
+    
+    #ruta-destino {
+      font-weight: bold;
+      color: #003366;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Transformar Excel en Dynamic Form <span style="font-size:0.7em; font-weight:normal; opacity:0.85;">v1.1</span></h1>
+    <span>CMP</span>
+  </header>
+  <div class="container">
+    <div class="controls">
+      <button id="seleccionar-carpeta">📂 Seleccionar carpeta con Excel</button>
+      <button id="seleccionar-destino">📁 Seleccionar carpeta destino</button>
+      <span id="ruta-destino"></span>
+    </div>
+    
+    <!-- 🆕 CONTADORES -->
+    <div class="contadores-container">
+      <div class="contador">
+        <div class="contador-numero" id="contador-total">0</div>
+        <div class="contador-label">📊 Total Archivos</div>
+      </div>
+      <div class="contador contador-procesados">
+        <div class="contador-numero" id="contador-procesados">0</div>
+        <div class="contador-label">✅ Procesados</div>
+      </div>
+      <div class="contador contador-errores">
+        <div class="contador-numero" id="contador-errores">0</div>
+        <div class="contador-label">❌ Errores</div>
+      </div>
+    </div>
+    
+    <div class="controls">
+      <button id="procesar-todos">⚙️ Procesar Seleccionados</button>
+      <!-- 🆕 BOTÓN FILTRAR ERRORES -->
+      <button id="filtrar-errores">🔍 Filtrar Errores</button>
+    </div>
+    
+    <table id="tabla-archivos">
+      <thead>
+        <tr>
+          <th style="width: 50px;"><input type="checkbox" id="seleccionar-todos"></th>
+          <th style="width: 250px;">Nombre</th>
+          <th style="width: 100px;">Estatus</th>
+          <th style="width: 300px;">Detalle del Error</th>
+          <th style="width: 50px;">⚙️</th>
+          <th style="width: 50px;">🗑️</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>

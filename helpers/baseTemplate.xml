@@ -1,0 +1,1169 @@
+<?xml version="1.0" encoding="UTF-8"?><xh:html xmlns:sql="http://orbeon.org/oxf/xml/sql" xmlns:fr="http://orbeon.org/oxf/xml/form-runner" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xxf="http://orbeon.org/oxf/xml/xforms" xmlns:map="http://www.w3.org/2005/xpath-functions/map" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xh="http://www.w3.org/1999/xhtml" xmlns:array="http://www.w3.org/2005/xpath-functions/array" xmlns:math="http://www.w3.org/2005/xpath-functions/math" xmlns:exf="http://www.exforms.org/exf/1-0" xmlns:saxon="http://saxon.sf.net/" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:fb="http://orbeon.org/oxf/xml/form-builder" xmlns:xxi="http://orbeon.org/oxf/xml/xinclude" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xf="http://www.w3.org/2002/xforms">
+    <xh:head>
+        <xh:title>2.A Tambor magnético</xh:title>
+        <xh:style type="text/css">
+ 		.xbl-fr-tinymce.xforms-readonly .xbl-fr-tinymce-div {
+            background-color: #ffffff;
+            cursor: not-allowed;
+            display: grid;
+            align-content: space-around;
+            justify-content: space-between;
+            align-items: start;
+            justify-items: start;
+            padding: 0;
+            border: 0;
+            color: black;
+            }
+         .orbeon input[readonly], .orbeon textarea[readonly] {
+   			 background-color: #ffffff;
+					}
+                
+          .xbl-fr-tinymce .xbl-fr-tinymce-div {
+            min-width: 1px;
+            min-height: 68px;
+            box-sizing: border-box;
+            padding: 0;
+            border: 1px solid #ffffff;
+            border-radius: 4px;
+            box-shadow: none;
+            transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+        }
+                    </xh:style>
+        <xf:model id="fr-form-model" xxf:expose-xpath-types="true" xxf:analysis.calculate="true">
+
+            
+            <xf:instance id="fr-form-instance" xxf:exclude-result-prefixes="#all" xxf:index="id">
+                <form>
+                    <cabecera>
+                        <grid-1>
+                            <logo filename="logo CMP.jpg" mediatype="image/jpeg" size="12760">/fr/service/persistence/crud/mantenimiento/man_prev_electrico/form/ae8189da3ef3d3aa706738466c9965ab3d022e6b.bin</logo>
+                            <pauta/>
+                            <revision/>
+                        </grid-1>
+                        <grid-3>
+                            <area/>
+                            <especialidad/>
+                            <orden_trabajo/>
+                            <fecha/>
+                        </grid-3>
+                        <grid-4>
+                            <estado_equipo/>
+                            <personas/>
+                            <tiempo_ejecucion/>
+                            <tiempo_traslado/>
+                        </grid-4>
+                        <grid-5>
+                            <titulo/>
+                            <control-1/>
+                        </grid-5>
+                        <tabla_firmas>
+                            <tabla_firmas-iteration>
+                                <nombre/>
+                                <firma/>
+                            </tabla_firmas-iteration>
+                            <tabla_firmas-iteration>
+                                <nombre/>
+                                <firma/>
+                            </tabla_firmas-iteration>
+                        </tabla_firmas>
+                        
+                    </cabecera>
+                    <seguridad>
+                        <grid-2>
+                            <epp_obli filename="Captura de pantalla 2025-04-08 143904.png" mediatype="image/png" size="42380">/fr/service/persistence/crud/mantenimiento/man_prev_electrico/form/a9c1b71a38bfb2dcd30e780a8b2afd7efde4c2e2.bin</epp_obli>
+                            <epp_especifico/>
+                        </grid-2>
+                        <grid-9>
+                            <titulo2/>
+                            <control-21/>
+                        </grid-9>
+                        <grid-10>
+                            <epf/>
+                            <control-23/>
+                        </grid-10>
+                        <grid-7>
+                            <control-12 filename="Captura de pantalla 2025-04-08 151939.png" mediatype="image/png" size="14583">/fr/service/persistence/crud/mantenimiento/man_prev_electrico/form/6ba645f7326fed5e5340f920164f98646d553e5e.bin</control-12>
+                            <control-3>false</control-3>
+                            <control-13 filename="Captura de pantalla 2025-04-08 152032.png" mediatype="image/png" size="14645">/fr/service/persistence/crud/mantenimiento/man_prev_electrico/form/7da34b7237fc9565d9d5554e182316a213b8a1bd.bin</control-13>
+                            <control-4>false</control-4>
+                            <control-15 filename="Captura de pantalla 2025-04-08 152132.png" mediatype="image/png" size="12895">/fr/service/persistence/crud/mantenimiento/man_prev_electrico/form/1be9dd81f4a9b908bfed92a0a50a7ee575672adb.bin</control-15>
+                            <control-14>false</control-14>
+                            <control-8 filename="Captura de pantalla 2025-04-08 151556.png" mediatype="image/png" size="17150">/fr/service/persistence/crud/mantenimiento/man_prev_electrico/form/821fabf57efa993323ac2e9f7337f53912abc8ff.bin</control-8>
+                            <control-9>false</control-9>
+                        </grid-7>
+                        <grid-8>
+                            <control-19 filename="Captura de pantalla 2025-04-08 152425.png" mediatype="image/png" size="17136">/fr/service/persistence/crud/mantenimiento/man_prev_electrico/form/e88a3628e14fdb0e38730383532f9d79954dd4f0.bin</control-19>
+                            <control-18>false</control-18>
+                            <control-11 filename="Captura de pantalla 2025-04-08 151713.png" mediatype="image/png" size="13769">/fr/service/persistence/crud/mantenimiento/man_prev_electrico/form/a1d4bcb03c24305bdf87c4ecb66e5c9123a5b9a4.bin</control-11>
+                            <control-10>false</control-10>
+                            <control-17 filename="Captura de pantalla 2025-04-08 152225.png" mediatype="image/png" size="19247">/fr/service/persistence/crud/mantenimiento/man_prev_electrico/form/1be36fad5bb4edde3560c9cd7c17e46a9de91c00.bin</control-17>
+                            <control-16>false</control-16>
+                            <control-2 filename="Captura de pantalla 2025-04-08 144108.png" mediatype="image/png" size="19829">/fr/service/persistence/crud/mantenimiento/man_prev_electrico/form/0239179f922dfee67b77d8c2eba4834ca85618b5.bin</control-2>
+                            <control-7>false</control-7>
+                        </grid-8>
+                        <grid-6>
+                            <control-6 filename="Captura de pantalla 2025-04-08 150940.png" mediatype="image/png" size="15554">/fr/service/persistence/crud/mantenimiento/man_prev_electrico/form/f94b6656d92fa9e1f9ee5ab87ba8145c72faecaf.bin</control-6>
+                            <control-5>false</control-5>
+                            <control-20/>
+                        </grid-6>
+                        <grid-11><documentos filename="" mediatype="" size=""/>
+                            
+                        </grid-11><grid-15/>
+                    </seguridad>
+                    <section-1>
+                        <grid-12>
+                            <control-24/>
+                        </grid-12>
+                        <tabla_tareas>
+                            <tabla_tareas-iteration>
+                                <control-26><div><strong>1</strong></div></control-26>
+                                <equipo><div>Tambor magnético</div></equipo>
+                                <componente><div>Motor eléctrico</div></componente>
+                                <act_mtto><div>Limpiar e inspeccionar bornera de conexiones o bushing.</div></act_mtto>
+                                <limite><div>Afianzadas a caja de conexiones, cable dimensionado para el consumo de corriente, sin solturas.</div></limite>
+                                
+                                
+                                
+                                
+                                <tiempo>10</tiempo>
+                                <falla_fun/>
+                                <observaciones/>
+                                
+                            </tabla_tareas-iteration>
+                            <tabla_tareas-iteration>
+                                <control-26><div><strong>2</strong></div></control-26>
+                                <equipo><div>Tambor magnético</div></equipo>
+                                <componente><div>Motor eléctrico</div></componente>
+                                <act_mtto><div>Limpiar e inspeccionar ventilador de motor eléctrico.</div></act_mtto>
+                                <limite><div><span class="custom-cursor-default-hover">Rejillas limpias, sin material adherido.</span><br data-start="94" data-end="97"><span class="custom-cursor-default-hover">Álabes limpios, sin signos de desgaste ni fisuras.</span></div></limite>
+                                
+                                
+                                
+                                
+                                <tiempo>15</tiempo>
+                                <falla_fun/>
+                                <observaciones/>
+                                
+                            </tabla_tareas-iteration>
+                            <tabla_tareas-iteration>
+                                <control-26><div><strong>3</strong></div></control-26>
+                                <equipo><div>Tambor magnético</div></equipo>
+                                <componente><div>Motor eléctrico</div></componente>
+                                <act_mtto><div>Limpiar e inspeccionar caja conexión de motor eléctrico.</div></act_mtto>
+                                <limite><div>Tapa y caja de conexiones limpia, hermética, sin fisuras.<br data-start="159" data-end="162">Caja de conexiones sin fisuras, afianzada al motor con todos sus pernos de montaje y sellado.</div></limite>
+                                
+                                
+                                
+                                
+                                <tiempo>10</tiempo>
+                                <falla_fun/>
+                                <observaciones/>
+                                
+                            </tabla_tareas-iteration>
+                            <tabla_tareas-iteration>
+                                <control-26><div><strong>4</strong></div></control-26>
+                                <equipo><div>Tambor magnético</div></equipo>
+                                <componente><div>Motor eléctrico</div></componente>
+                                <act_mtto><div>Limpiar e inspeccionar canalizaciones a caja de conexión de motor eléctrico.</div></act_mtto>
+                                <limite><div>Canalizaciones y acometida afianzadas a caja de conexiones. Acometida sellada con espuma de poliuretano expansible intumescente, afianzada y sin holguras.</div></limite>
+                                
+                                
+                                
+                                
+                                <tiempo>15</tiempo>
+                                <falla_fun/>
+                                <observaciones/>
+                                
+                            </tabla_tareas-iteration>
+                            <tabla_tareas-iteration>
+                                <control-26><div><strong>5</strong></div></control-26>
+                                <equipo><div>Tambor magnético</div></equipo>
+                                <componente><div>Motor eléctrico</div></componente>
+                                <act_mtto><div>Limpiar e inspeccionar base de motor eléctrico.</div></act_mtto>
+                                <limite><div>Base de motor afianzada con todos sus pernos basales a la estructura de soportación, con un torque aceptable.<br data-start="209" data-end="212">Estructura basal sin fisuras ni roturas que perjudiquen el funcionamiento estable del motor.</div></limite>
+                                
+                                
+                                
+                                
+                                <tiempo>10</tiempo>
+                                <falla_fun/>
+                                <observaciones/>
+                                
+                            </tabla_tareas-iteration>
+                            <tabla_tareas-iteration>
+                                <control-26><div><strong>6</strong></div></control-26>
+                                <equipo><div>Tambor magnético</div></equipo>
+                                <componente><div>Motor eléctrico</div></componente>
+                                <act_mtto><div>Limpiar e inspeccionar conexión a tierra de motor eléctrico.</div></act_mtto>
+                                <limite><div>Conductor y terminal limpios, sin hebras sueltas, sin fisuras, sin signos de sulfatación, afirmados al terminal en la caja de conexiones y a la estructura de toma de tierra.</div></limite>
+                                
+                                
+                                
+                                
+                                <tiempo>10</tiempo>
+                                <falla_fun/>
+                                <observaciones/>
+                                
+                            </tabla_tareas-iteration>
+                            <tabla_tareas-iteration>
+                                <control-26><div><strong>7</strong></div></control-26>
+                                <equipo><div>Tambor magnético</div></equipo>
+                                <componente><div>Cubículo CCM</div></componente>
+                                <act_mtto><div>Limpiar e inspeccionar tablero y/o cubículo ccm.</div></act_mtto>
+                                <limite><div>Sin presencia de polvo, elemento sin daños físicos, corrosión, material depositado o adherido.</div></limite>
+                                
+                                
+                                
+                                
+                                <tiempo>20</tiempo>
+                                <falla_fun/>
+                                <observaciones/>
+                                
+                            </tabla_tareas-iteration>
+                            <tabla_tareas-iteration>
+                                <control-26><div><strong>8</strong></div></control-26>
+                                <equipo><div>Tambor magnético</div></equipo>
+                                <componente><div>Cubículo CCM</div></componente>
+                                <act_mtto><div>Limpiar e inspeccionar líneas a relé de partida mx.</div></act_mtto>
+                                <limite><div>Limpio y sin soltura, reapretar y/o cambiar de ser necesario.</div></limite>
+                                
+                                
+                                
+                                
+                                <tiempo>10</tiempo>
+                                <falla_fun/>
+                                <observaciones/>
+                                
+                            </tabla_tareas-iteration>
+                            <tabla_tareas-iteration>
+                                <control-26><div><strong>9</strong></div></control-26>
+                                <equipo><div>Tambor magnético</div></equipo>
+                                <componente><div>Cubículo CCM</div></componente>
+                                <act_mtto><div>Limpiar e inspeccionar líneas a luces indicadoras funcionando/detenido de cubículo.</div></act_mtto>
+                                <limite><div>Limpio y sin soltura, reapretar de ser necesario.</div></limite>
+                                
+                                
+                                
+                                
+                                <tiempo>10</tiempo>
+                                <falla_fun/>
+                                <observaciones/>
+                                
+                            </tabla_tareas-iteration>
+                            <tabla_tareas-iteration>
+                                <control-26><div><strong>10</strong></div></control-26>
+                                <equipo><div>Tambor magnético</div></equipo>
+                                <componente><div>Cubículo CCM</div></componente>
+                                <act_mtto><div>Prueba luces indicadoras funcionando/detenido de cubículo.</div></act_mtto>
+                                <limite><div>Deben encontrarse operativas e íntegras, sin daño.</div></limite>
+                                
+                                
+                                
+                                
+                                <tiempo>10</tiempo>
+                                <falla_fun/>
+                                <observaciones/>
+                                
+                            </tabla_tareas-iteration>
+                            <tabla_tareas-iteration>
+                                <control-26><div><strong>11</strong></div></control-26>
+                                <equipo><div>Tambor magnético</div></equipo>
+                                <componente><div>Cubículo CCM</div></componente>
+                                <act_mtto><div>Limpiar e inspeccionar terminales de conexión de fuerza y control de cubículo.</div></act_mtto>
+                                <limite><div>Limpio y sin soltura, reapretar de ser necesario, sin daños en mufas.</div></limite>
+                                
+                                
+                                
+                                
+                                <tiempo>10</tiempo>
+                                <falla_fun/>
+                                <observaciones/>
+                                
+                            </tabla_tareas-iteration>
+                            <tabla_tareas-iteration>
+                                <control-26><div><strong>12</strong></div></control-26>
+                                <equipo><div>Tambor magnético</div></equipo>
+                                <componente><div>Cubículo CCM</div></componente>
+                                <act_mtto><div>Limpiar e inspeccionar CCM en sala eléctrica.</div></act_mtto>
+                                <limite><div>Tapa y caja, sin fisuras ni abolladuras. Debe ser aspirado y quedar sin polvo acumulado.</div></limite>
+                                
+                                
+                                
+                                
+                                <tiempo>10</tiempo>
+                                <falla_fun/>
+                                <observaciones/>
+                                
+                            </tabla_tareas-iteration>
+                            <tabla_tareas-iteration>
+                                <control-26><div><strong>13</strong></div></control-26>
+                                <equipo><div>Tambor magnético</div></equipo>
+                                <componente><div>Cubículo CCM</div></componente>
+                                <act_mtto><div>Limpiar e inspeccionar conexión a tierra de tablero sala eléctrica.</div></act_mtto>
+                                <limite><div>Limpio y sin soltura.</div></limite>
+                                
+                                
+                                
+                                
+                                <tiempo>5</tiempo>
+                                <falla_fun/>
+                                <observaciones/>
+                                
+                            </tabla_tareas-iteration>
+                            <tabla_tareas-iteration>
+                                <control-26><div><strong>14</strong></div></control-26>
+                                <equipo><div>Tambor magnético</div></equipo>
+                                <componente><div>Cubículo CCM</div></componente>
+                                <act_mtto><div>Limpiar e inspeccionar regleta de control del tablero en sala eléctrica.</div></act_mtto>
+                                <limite><div>Limpio, bien afianzadas a caja de conexiones, cable dimensionado para el consumo de corriente, reapretar de ser necesario.</div></limite>
+                                
+                                
+                                
+                                
+                                <tiempo>10</tiempo>
+                                <falla_fun/>
+                                <observaciones/>
+                                
+                            </tabla_tareas-iteration>
+                            <tabla_tareas-iteration>
+                                <control-26><div><strong>15</strong></div></control-26>
+                                <equipo><div>Tambor magnético</div></equipo>
+                                <componente><div>Variador de frecuencia</div></componente>
+                                <act_mtto><div>Limpiar e inspeccionar variador de frecuencia.</div></act_mtto>
+                                <limite><div>Bornera sin presencia de polvo (aspirado), elemento sin daños físicos, corrosión, material depositado o adherido.</div></limite>
+                                
+                                
+                                
+                                
+                                <tiempo>20</tiempo>
+                                <falla_fun/>
+                                <observaciones/>
+                                
+                            </tabla_tareas-iteration>
+                            <tabla_tareas-iteration>
+                                <control-26><div><strong>16</strong></div></control-26>
+                                <equipo><div>Tambor magnético</div></equipo>
+                                <componente><div>Variador de frecuencia</div></componente>
+                                <act_mtto><div>Limpiar e inspeccionar líneas de fuerza de variador de frecuencia.</div></act_mtto>
+                                <limite><div>Sin soltura, realizar reapriete de ser necesario.</div></limite>
+                                
+                                
+                                
+                                
+                                <tiempo>10</tiempo>
+                                <falla_fun/>
+                                <observaciones/>
+                                
+                            </tabla_tareas-iteration>
+                            <tabla_tareas-iteration>
+                                <control-26><div><strong>17</strong></div></control-26>
+                                <equipo><div>Tambor magnético</div></equipo>
+                                <componente><div>Variador de frecuencia</div></componente>
+                                <act_mtto><div>Limpiar e inspeccionar líneas de control de variador de frecuencia.</div></act_mtto>
+                                <limite><div>Sin soltura, realizar reapriete de ser necesario.</div></limite>
+                                
+                                
+                                
+                                
+                                <tiempo>10</tiempo>
+                                <falla_fun/>
+                                <observaciones/>
+                                
+                            </tabla_tareas-iteration>
+                            <tabla_tareas-iteration>
+                                <control-26><div><strong>18</strong></div></control-26>
+                                <equipo><div>Tambor magnético</div></equipo>
+                                <componente><div>Variador de frecuencia</div></componente>
+                                <act_mtto><div>Limpiar e inspeccionar ventiladores de variador de frecuencia.</div></act_mtto>
+                                <limite><div>Sin soltura, realizar reapriete de ser necesario y sin obstrucciones.</div></limite>
+                                
+                                
+                                
+                                
+                                <tiempo>5</tiempo>
+                                <falla_fun/>
+                                <observaciones/>
+                                
+                            </tabla_tareas-iteration>
+                            <tabla_tareas-iteration>
+                                <control-26><div><strong>19</strong></div></control-26>
+                                <equipo><div>Tambor magnético</div></equipo>
+                                <componente><div>Variador de frecuencia</div></componente>
+                                <act_mtto><div>Limpiar e inspeccionar pantalla de visualización de variador de frecuencia.</div></act_mtto>
+                                <limite><div>Pantalla sin daños y datos legibles.</div></limite>
+                                
+                                
+                                
+                                
+                                <tiempo>5</tiempo>
+                                <falla_fun/>
+                                <observaciones/>
+                                
+                            </tabla_tareas-iteration>
+                            <tabla_tareas-iteration>
+                                <control-26><div><strong>20</strong></div></control-26>
+                                <equipo><div>Tambor magnético</div></equipo>
+                                <componente><div>Botonera parada de emergencia partir/parar</div></componente>
+                                <act_mtto><div>Limpiar e inspeccionar interruptor parada de emergencia.</div></act_mtto>
+                                <limite><div>Bornera sin presencia de polvo, elemento sin daños físicos, base en buenas condiciones, sin corrosión ni material depositado o adherido. Botonera y contactos en buen estado. Interruptor sellado correctamente, sin cables de señal presionados.</div></limite>
+                                
+                                
+                                
+                                
+                                <tiempo>15</tiempo>
+                                <falla_fun/>
+                                <observaciones/>
+                                
+                            </tabla_tareas-iteration>
+                        </tabla_tareas>
+                        <grid-13>
+                            <control-22/>
+                            <total/>
+                            <hs_total/>
+                            <control-25/>
+                        </grid-13>
+                        <grid-14>
+                            <obs_grales/>
+                        </grid-14>
+                        <tabla_insumos>
+                            <tabla_insumos-iteration>
+                                <id><div><strong>1</strong></div></id>
+                                <cantidad/>
+                                <insumos_repuestos/>
+                            </tabla_insumos-iteration>
+                        </tabla_insumos><grid-16><control-27 filename="" mediatype="" size=""/><control-28 filename="" mediatype="" size=""/></grid-16>
+                    </section-1>
+                </form>
+            </xf:instance>
+
+            
+            <xf:bind id="fr-form-binds" ref="instance('fr-form-instance')">
+                <xf:bind id="cabecera-bind" name="cabecera" ref="cabecera">
+                    <xf:bind id="grid-1-bind" ref="grid-1" name="grid-1">
+                        <xf:bind id="logo-bind" ref="logo" name="logo" type="xf:anyURI"/>
+                        <xf:bind id="pauta-bind" ref="pauta" name="pauta"/>
+                        <xf:bind id="revision-bind" ref="revision" name="revision"/>
+                    </xf:bind>
+                    <xf:bind id="grid-3-bind" ref="grid-3" name="grid-3">
+                        <xf:bind id="area-bind" ref="area" name="area" xxf:whitespace="trim"/>
+                        <xf:bind id="especialidad-bind" ref="especialidad" name="especialidad" xxf:whitespace="trim"/>
+                        <xf:bind id="orden_trabajo-bind" ref="orden_trabajo" name="orden_trabajo" type="xf:integer"/>
+                        <xf:bind id="fecha-bind" ref="fecha" name="fecha" type="xf:date"/>
+                    </xf:bind>
+                    <xf:bind id="grid-4-bind" ref="grid-4" name="grid-4">
+                        <xf:bind id="estado_equipo-bind" ref="estado_equipo" name="estado_equipo"/>
+                        <xf:bind id="tiempo_ejecucion-bind" ref="tiempo_ejecucion" name="tiempo_ejecucion" type="xf:decimal"/>
+                        <xf:bind id="tiempo_traslado-bind" ref="tiempo_traslado" name="tiempo_traslado" type="xf:decimal"/>
+                        <xf:bind id="personas-bind" ref="personas" name="personas" type="xf:integer"/>
+                    </xf:bind>
+                    <xf:bind id="grid-5-bind" ref="grid-5" name="grid-5">
+                        <xf:bind id="titulo-bind" ref="titulo" name="titulo"/>
+                        <xf:bind id="control-1-bind" ref="control-1" name="control-1"/>
+                    </xf:bind>
+                    <xf:bind id="tabla_firmas-bind" ref="tabla_firmas" name="tabla_firmas">
+                        <xf:bind id="tabla_firmas-iteration-bind" ref="tabla_firmas-iteration" name="tabla_firmas-iteration">
+                            <xf:bind id="nombre-bind" ref="nombre" name="nombre" xxf:whitespace="trim"/>
+                            <xf:bind id="firma-bind" ref="firma" name="firma" type="xf:anyURI"/>
+                        </xf:bind>
+                    </xf:bind>
+                    
+                </xf:bind>
+                <xf:bind id="seguridad-bind" ref="seguridad" name="seguridad">
+                    <xf:bind id="grid-2-bind" ref="grid-2" name="grid-2">
+                        <xf:bind id="epp_obli-bind" ref="epp_obli" name="epp_obli" type="xf:anyURI"/>
+                        <xf:bind id="epp_especifico-bind" ref="epp_especifico" name="epp_especifico"/>
+                    </xf:bind>
+                    <xf:bind id="grid-7-bind" ref="grid-7" name="grid-7">
+                        <xf:bind id="control-3-bind" ref="control-3" name="control-3" type="xf:boolean"/>
+                        <xf:bind id="control-4-bind" ref="control-4" name="control-4" type="xf:boolean"/>
+                        <xf:bind id="control-12-bind" ref="control-12" name="control-12" type="xf:anyURI"/>
+                        <xf:bind id="control-13-bind" ref="control-13" name="control-13" type="xf:anyURI"/>
+                        <xf:bind id="control-14-bind" ref="control-14" name="control-14" type="xf:boolean"/>
+                        <xf:bind id="control-15-bind" ref="control-15" name="control-15" type="xf:anyURI"/>
+                        <xf:bind id="control-8-bind" ref="control-8" name="control-8" type="xf:anyURI"/>
+                        <xf:bind id="control-9-bind" ref="control-9" name="control-9" type="xf:boolean"/>
+                    </xf:bind>
+                    <xf:bind id="grid-8-bind" ref="grid-8" name="grid-8">
+                        <xf:bind id="control-18-bind" ref="control-18" name="control-18" type="xf:boolean"/>
+                        <xf:bind id="control-19-bind" ref="control-19" name="control-19" type="xf:anyURI"/>
+                        <xf:bind id="control-11-bind" ref="control-11" name="control-11" type="xf:anyURI"/>
+                        <xf:bind id="control-10-bind" ref="control-10" name="control-10" type="xf:boolean"/>
+                        <xf:bind id="control-17-bind" ref="control-17" name="control-17" type="xf:anyURI"/>
+                        <xf:bind id="control-16-bind" ref="control-16" name="control-16" type="xf:boolean"/>
+                        <xf:bind id="control-2-bind" ref="control-2" name="control-2" type="xf:anyURI"/>
+                        <xf:bind id="control-7-bind" ref="control-7" name="control-7" type="xf:boolean"/>
+                    </xf:bind>
+                    <xf:bind id="grid-6-bind" ref="grid-6" name="grid-6">
+                        <xf:bind id="control-5-bind" ref="control-5" name="control-5" type="xf:boolean"/>
+                        <xf:bind id="control-6-bind" ref="control-6" name="control-6" type="xf:anyURI"/>
+                        <xf:bind id="control-20-bind" ref="control-20" name="control-20"/>
+                    </xf:bind>
+                    <xf:bind id="grid-9-bind" ref="grid-9" name="grid-9">
+                        <xf:bind id="titulo2-bind" ref="titulo2" name="titulo2"/>
+                        <xf:bind id="control-21-bind" ref="control-21" name="control-21"/>
+                    </xf:bind>
+                    <xf:bind id="grid-10-bind" ref="grid-10" name="grid-10">
+                        <xf:bind id="epf-bind" ref="epf" name="epf"/>
+                        <xf:bind id="control-23-bind" ref="control-23" name="control-23"/>
+                    </xf:bind>
+                    <xf:bind id="grid-11-bind" ref="grid-11" name="grid-11"><xf:bind id="documentos-bind" ref="documentos" name="documentos" type="xf:anyURI" constraint="xxf:upload-mediatypes('image/*')"/>
+                        
+                    </xf:bind><xf:bind id="grid-15-bind" ref="grid-15" name="grid-15"/>
+                </xf:bind>
+                <xf:bind id="section-1-bind" ref="section-1" name="section-1">
+                    <xf:bind id="grid-12-bind" ref="grid-12" name="grid-12">
+                        <xf:bind id="control-24-bind" ref="control-24" name="control-24"/>
+                    </xf:bind>
+                    <xf:bind id="tabla_tareas-bind" ref="tabla_tareas" name="tabla_tareas">
+                        <xf:bind id="tabla_tareas-iteration-bind" ref="tabla_tareas-iteration" name="tabla_tareas-iteration">
+                            
+                            
+                            
+                            
+                            
+                            <xf:bind id="tiempo-bind" ref="tiempo" name="tiempo" type="xf:decimal" readonly="true()"/>
+                            <xf:bind id="falla_fun-bind" ref="falla_fun" name="falla_fun"/>
+                            <xf:bind id="equipo-bind" ref="equipo" name="equipo"/>
+                            <xf:bind id="control-26-bind" ref="control-26" name="control-26"/>
+                            <xf:bind id="componente-bind" ref="componente" name="componente"/>
+                            <xf:bind id="act_mtto-bind" ref="act_mtto" name="act_mtto"/>
+                            <xf:bind id="limite-bind" ref="limite" name="limite"/>
+                            <xf:bind id="observaciones-bind" ref="observaciones" name="observaciones"/>
+                        </xf:bind>
+                    </xf:bind>
+                    <xf:bind id="grid-13-bind" ref="grid-13" name="grid-13">
+                        <xf:bind id="control-22-bind" ref="control-22" name="control-22"/>
+                        <xf:bind id="control-25-bind" ref="control-25" name="control-25"/>
+                        <xf:bind id="total-bind" ref="total" name="total"/>
+                        <xf:bind id="hs_total-bind" ref="hs_total" name="hs_total"/>
+                    </xf:bind>
+                    <xf:bind id="grid-14-bind" ref="grid-14" name="grid-14">
+                        <xf:bind id="obs_grales-bind" ref="obs_grales" name="obs_grales"/>
+                    </xf:bind>
+                    <xf:bind id="tabla_insumos-bind" ref="tabla_insumos" name="tabla_insumos">
+                        <xf:bind id="tabla_insumos-iteration-bind" ref="tabla_insumos-iteration" name="tabla_insumos-iteration">
+                            <xf:bind id="id-bind" ref="id" name="id"/>
+                            <xf:bind id="cantidad-bind" ref="cantidad" name="cantidad"/>
+                            <xf:bind id="insumos_repuestos-bind" ref="insumos_repuestos" name="insumos_repuestos" xxf:whitespace="trim"/>
+                        </xf:bind>
+                    </xf:bind><xf:bind id="grid-16-bind" ref="grid-16" name="grid-16"><xf:bind id="control-27-bind" ref="control-27" name="control-27" type="xf:anyURI" constraint="xxf:upload-mediatypes('image/*')"/><xf:bind id="control-28-bind" ref="control-28" name="control-28" type="xf:anyURI" constraint="xxf:upload-mediatypes('image/*')"/></xf:bind>
+                </xf:bind>
+            </xf:bind>
+
+            
+            <xf:instance id="fr-form-metadata" xxf:readonly="true" xxf:exclude-result-prefixes="#all">
+                <metadata>
+                    <application-name>mantenimiento</application-name>
+                    <form-name>man_prev_electrico</form-name>
+                    <title xml:lang="en">2.A Tambor magnético</title>
+                    <description xml:lang="en"/>
+                    <title xml:lang="es">2.A Tambor magnético</title>
+                    <description xml:lang="es" mediatype="text/html"/>
+                    <created-with-version>1.0.0 PE</created-with-version>
+                    
+                    
+                    
+                    
+                    
+                    
+                    <grid-tab-order>default</grid-tab-order>
+                    
+                    
+                    
+                    
+                    
+                    
+                <email><templates><template name="default"><headers/><exclude-from-all-control-values/></template></templates><parameters/></email><updated-with-version>1.0.0 PE</updated-with-version><migration version="4.8.0">[{ "path": "cabecera/tabla_firmas", "iteration-name": "tabla_firmas-iteration" },{ "path": "section-1/tabla_tareas", "iteration-name": "tabla_tareas-iteration" },{ "path": "section-1/tabla_insumos", "iteration-name": "tabla_insumos-iteration" }]</migration><migration version="2019.1.0">{"migrations":[{"containerPath":[{"value":"cabecera"}],"newGridElem":{"value":"grid-1"},"afterElem":null,"content":[{"value":"logo"},{"value":"pauta"},{"value":"revision"}],"topLevel":true},{"containerPath":[{"value":"cabecera"}],"newGridElem":{"value":"grid-3"},"afterElem":{"value":"grid-1"},"content":[{"value":"area"},{"value":"especialidad"},{"value":"orden_trabajo"},{"value":"fecha"}],"topLevel":true},{"containerPath":[{"value":"cabecera"}],"newGridElem":{"value":"grid-4"},"afterElem":{"value":"grid-3"},"content":[{"value":"estado_equipo"},{"value":"personas"},{"value":"tiempo_ejecucion"},{"value":"tiempo_traslado"}],"topLevel":true},{"containerPath":[{"value":"cabecera"}],"newGridElem":{"value":"grid-5"},"afterElem":{"value":"grid-4"},"content":[{"value":"titulo"},{"value":"control-1"}],"topLevel":true},{"containerPath":[{"value":"seguridad"}],"newGridElem":{"value":"grid-2"},"afterElem":null,"content":[{"value":"epp_obli"},{"value":"epp_especifico"}],"topLevel":true},{"containerPath":[{"value":"seguridad"}],"newGridElem":{"value":"grid-9"},"afterElem":{"value":"grid-2"},"content":[{"value":"titulo2"},{"value":"control-21"}],"topLevel":true},{"containerPath":[{"value":"seguridad"}],"newGridElem":{"value":"grid-10"},"afterElem":{"value":"grid-9"},"content":[{"value":"epf"},{"value":"control-23"}],"topLevel":true},{"containerPath":[{"value":"seguridad"}],"newGridElem":{"value":"grid-7"},"afterElem":{"value":"grid-10"},"content":[{"value":"control-12"},{"value":"control-3"},{"value":"control-13"},{"value":"control-4"},{"value":"control-15"},{"value":"control-14"},{"value":"control-8"},{"value":"control-9"}],"topLevel":true},{"containerPath":[{"value":"seguridad"}],"newGridElem":{"value":"grid-8"},"afterElem":{"value":"grid-7"},"content":[{"value":"control-19"},{"value":"control-18"},{"value":"control-11"},{"value":"control-10"},{"value":"control-17"},{"value":"control-16"},{"value":"control-2"},{"value":"control-7"}],"topLevel":true},{"containerPath":[{"value":"seguridad"}],"newGridElem":{"value":"grid-6"},"afterElem":{"value":"grid-8"},"content":[{"value":"control-6"},{"value":"control-5"},{"value":"control-20"}],"topLevel":true},{"containerPath":[{"value":"seguridad"}],"newGridElem":{"value":"grid-11"},"afterElem":{"value":"grid-6"},"content":[{"value":"documentos"}],"topLevel":true},{"containerPath":[{"value":"seguridad"}],"newGridElem":{"value":"grid-15"},"afterElem":{"value":"grid-11"},"content":[],"topLevel":true},{"containerPath":[{"value":"section-1"}],"newGridElem":{"value":"grid-12"},"afterElem":null,"content":[{"value":"control-24"}],"topLevel":true},{"containerPath":[{"value":"section-1"}],"newGridElem":{"value":"grid-13"},"afterElem":{"value":"tabla_tareas"},"content":[{"value":"control-22"},{"value":"total"},{"value":"hs_total"},{"value":"control-25"}],"topLevel":true},{"containerPath":[{"value":"section-1"}],"newGridElem":{"value":"grid-14"},"afterElem":{"value":"grid-13"},"content":[{"value":"obs_grales"}],"topLevel":true},{"containerPath":[{"value":"section-1"}],"newGridElem":{"value":"grid-16"},"afterElem":{"value":"tabla_insumos"},"content":[{"value":"control-27"},{"value":"control-28"}],"topLevel":true}]}</migration></metadata>
+            </xf:instance>
+
+            
+            <xf:instance id="fr-form-attachments" xxf:exclude-result-prefixes="#all">
+                <attachments/>
+            </xf:instance>
+
+            
+            <xf:instance xxf:readonly="true" id="fr-form-resources" xxf:exclude-result-prefixes="#all">
+                <resources>
+                    <resource xml:lang="en"><control-27><label/><hint/></control-27><control-28><label/><hint/></control-28><documentos><label/><hint/></documentos>
+                        <control-26>
+                            <label/>
+                            <hint/>
+                        </control-26>
+                        <id>
+                            <label/>
+                            <hint/>
+                        </id>
+                        <cantidad>
+                            <label/>
+                            <hint/>
+                        </cantidad>
+                        <insumos_repuestos>
+                            <label/>
+                            <hint/>
+                        </insumos_repuestos>
+                        <obs_grales>
+                            <label/>
+                            <hint/>
+                        </obs_grales>
+                        <control-22>
+                            <label/>
+                            <hint/>
+                        </control-22>
+                        <total>
+                            <text/>
+                        </total>
+                        <hs_total>
+                            <text/>
+                        </hs_total>
+                        <control-25>
+                            <label/>
+                            <hint/>
+                        </control-25>
+                        <equipo>
+                            <label/>
+                            <hint/>
+                        </equipo>
+                        <componente>
+                            <label/>
+                            <hint/>
+                        </componente>
+                        <act_mtto>
+                            <label/>
+                            <hint/>
+                        </act_mtto>
+                        <limite>
+                            <label/>
+                            <hint/>
+                        </limite>
+                        
+                        
+                        
+                        
+                        <tiempo>
+                            <label/>
+                            <hint/>
+                        </tiempo>
+                        <falla_fun>
+                            <label/>
+                            <hint/>
+                            <item>
+                                <label>First choice</label>
+                                <hint/>
+                                <value>1</value>
+                            </item>
+                            <item>
+                                <label>Second choice</label>
+                                <hint/>
+                                <value>2</value>
+                            </item>
+                            <item>
+                                <label>Third choice</label>
+                                <hint/>
+                                <value>3</value>
+                            </item>
+                        </falla_fun>
+                        <observaciones>
+                            <label/>
+                            <hint/>
+                        </observaciones>
+                        
+                        <control-24>
+                            <text xmlns:xxbl="http://orbeon.org/oxf/xml/xbl" xmlns:xbl="http://www.w3.org/ns/xbl" xmlns:p="http://www.orbeon.com/oxf/pipeline"/>
+                        </control-24>
+                        
+                        <control-6>
+                            <label/>
+                            <hint/>
+                        </control-6>
+                        <epf>
+                            <text/>
+                        </epf>
+                        <control-23>
+                            <text xmlns:xxbl="http://orbeon.org/oxf/xml/xbl" xmlns:xbl="http://www.w3.org/ns/xbl" xmlns:p="http://www.orbeon.com/oxf/pipeline"/>
+                        </control-23>
+                        <titulo2>
+                            <text/>
+                        </titulo2>
+                        <control-21>
+                            <label/>
+                            <hint/>
+                        </control-21>
+                        <control-19>
+                            <label/>
+                            <hint/>
+                        </control-19>
+                        <control-18>
+                            <label/>
+                            <hint/>
+                        </control-18>
+                        <control-11>
+                            <label/>
+                            <hint/>
+                        </control-11>
+                        <control-10>
+                            <label/>
+                            <hint/>
+                        </control-10>
+                        <control-17>
+                            <label/>
+                            <hint/>
+                        </control-17>
+                        <control-16>
+                            <label/>
+                            <hint/>
+                        </control-16>
+                        <control-2>
+                            <label/>
+                            <hint/>
+                        </control-2>
+                        <control-7>
+                            <label/>
+                            <hint/>
+                        </control-7>
+                        <control-12>
+                            <label/>
+                            <hint/>
+                        </control-12>
+                        <control-3>
+                            <label/>
+                            <hint/>
+                        </control-3>
+                        <control-13>
+                            <label/>
+                            <hint/>
+                        </control-13>
+                        <control-4>
+                            <label/>
+                            <hint/>
+                        </control-4>
+                        <control-15>
+                            <label/>
+                            <hint/>
+                        </control-15>
+                        <control-14>
+                            <label/>
+                            <hint/>
+                        </control-14>
+                        <control-8>
+                            <label/>
+                            <hint/>
+                        </control-8>
+                        <control-9>
+                            <label/>
+                            <hint/>
+                        </control-9>
+                        <control-5>
+                            <label/>
+                            <hint/>
+                        </control-5>
+                        <control-20>
+                            <label/>
+                            <hint/>
+                        </control-20>
+                        <epp_obli>
+                            <label/>
+                            <hint/>
+                        </epp_obli>
+                        <epp_especifico>
+                            <label/>
+                            <hint/>
+                        </epp_especifico>
+                        <nombre>
+                            <label/>
+                            <hint/>
+                        </nombre>
+                        <firma>
+                            <label/>
+                            <hint/>
+                        </firma>
+                        <titulo>
+                            <text/>
+                        </titulo>
+                        <control-1>
+                            <label/>
+                            <hint/>
+                        </control-1>
+                        <estado_equipo>
+                            <label/>
+                            <hint/>
+                            <item>
+                                <label>First choice</label>
+                                <hint/>
+                                <value>1</value>
+                            </item>
+                            <item>
+                                <label>Second choice</label>
+                                <hint/>
+                                <value>2</value>
+                            </item>
+                        </estado_equipo>
+                        <personas>
+                            <label/>
+                            <hint/>
+                        </personas>
+                        <tiempo_ejecucion>
+                            <label/>
+                            <hint/>
+                        </tiempo_ejecucion>
+                        <tiempo_traslado>
+                            <label/>
+                            <hint/>
+                        </tiempo_traslado>
+                        <area>
+                            <label/>
+                            <hint/>
+                        </area>
+                        <especialidad>
+                            <label/>
+                            <hint/>
+                        </especialidad>
+                        <orden_trabajo>
+                            <label/>
+                            <hint/>
+                        </orden_trabajo>
+                        <fecha>
+                            <label/>
+                            <hint/>
+                        </fecha>
+                        <logo>
+                            <label/>
+                            <hint/>
+                        </logo>
+                        <pauta>
+                            <text/>
+                        </pauta>
+                        <revision>
+                            <text/>
+                        </revision>
+                        <cabecera>
+                            <label>Cabecera</label>
+                        </cabecera>
+                        <seguridad/>
+                        <section-1>
+                            <label/>
+                            <help/>
+                        </section-1>
+                        
+                    </resource>
+                    <resource xml:lang="es"><control-27><label>Imágenes adjuntas</label><hint/></control-27><control-28><label>Imágenes adjuntas</label><hint/></control-28><documentos><label>Imágenes adjuntas</label><hint/></documentos>
+                        <control-26>
+                            <label>N° de tarea</label>
+                            <hint/>
+                        </control-26>
+                        <id>
+                            <label>ID</label>
+                            <hint/>
+                        </id>
+                        <cantidad>
+                            <label>Cantidad</label>
+                            <hint/>
+                        </cantidad>
+                        <insumos_repuestos>
+                            <label>Insumos y/o Repuestos</label>
+                            <hint/>
+                        </insumos_repuestos>
+                        <obs_grales>
+                            <label>Observaciones Generales:</label>
+                            <hint/>
+                        </obs_grales>
+                        <control-22>
+                            <label/>
+                            <hint/>
+                        </control-22>
+                        <total>
+                            <text><div><strong>TOTAL</strong></div></text>
+                        </total>
+                        <hs_total>
+                            <text><div><strong>220</strong></div></text>
+                        </hs_total>
+                        <control-25>
+                            <label/>
+                            <hint/>
+                        </control-25>
+                        <equipo>
+                            <label>Equipo (UT)</label>
+                            <hint/>
+                        </equipo>
+                        <componente>
+                            <label>Componente</label>
+                            <hint/>
+                        </componente>
+                        <act_mtto>
+                            <label>Actividad de  mantenimiento</label>
+                            <hint/>
+                        </act_mtto>
+                        <limite>
+                            <label>Límite  aceptable</label>
+                            <hint/>
+                        </limite>
+                        
+                        
+                        
+                        
+                        <tiempo>
+                            <label>Tiempo  (Min)</label>
+                            <hint/>
+                        </tiempo>
+                        <falla_fun>
+                            <label>Falla funcional</label>
+                            <hint/>
+                            <item>
+                                <label>No: normal</label>
+                                <hint/>
+                                <value>1</value>
+                            </item>
+                            <item>
+                                <label>Si: con falla</label>
+                                <hint/>
+                                <value>2</value>
+                            </item>
+                            <item>
+                                <label>NA: no aplica</label>
+                                <hint/>
+                                <value>3</value>
+                            </item>
+                        </falla_fun>
+                        <observaciones>
+                            <label>Observaciones</label>
+                            <hint/>
+                        </observaciones>
+                        
+                        <control-24>
+                            <text xmlns:xxbl="http://orbeon.org/oxf/xml/xbl" xmlns:xbl="http://www.w3.org/ns/xbl" xmlns:p="http://www.orbeon.com/oxf/pipeline"><div>
+<table class="fr-tinymce-table" dir="ltr" cellspacing="0" cellpadding="0" data-sheets-root="1" data-sheets-baot="1"><colgroup span="1"><col span="1" width="55"><col span="1" width="157"><col span="1" width="130"><col span="1" width="39"><col span="1" width="158"><col span="1" width="80"><col span="1" width="298"><col span="1" width="66"><col span="1" width="101"><col span="1" width="32"><col span="1" width="66"><col span="1" width="22"><col span="1" width="88"></colgroup>
+<tbody>
+<tr>
+<td colspan="13" rowspan="1"><strong><span style="font-size: 10pt;">Observaciones:</span> </strong><br><strong>1.- Si su respuesta es Si en la falla funcional genere aviso </strong><br><strong>2.- Todo aviso debe ser generado a ubicación técnica indicada en la Pauta</strong><br><strong>3..- Indique claramente el limite aceptable encontrado en terreno</strong></td>
+</tr>
+</tbody>
+</table>
+</div></text>
+                        </control-24>
+                        
+                        <control-6>
+                            <label/>
+                            <hint/>
+                        </control-6>
+                        <epf>
+                            <text><div>
+<table class="fr-tinymce-table" dir="ltr" cellspacing="0" cellpadding="0" data-sheets-root="1" data-sheets-baot="1"><colgroup span="1"><col span="1" width="101"><col span="1" width="32"><col span="1" width="66"><col span="1" width="22"><col span="1" width="88"></colgroup>
+<tbody>
+<tr>
+<td colspan="5" rowspan="1">
+<div><strong>EPF</strong><br>1.-Covid 19<br>2.-Trab.Altura<br>3.-Op.Ferroviarias<br>4.-Control de Emergencia<br>5.-Operaciones Portuarias</div>
+<div><span class="font6">6.-Izaje y Carga Suspendida</span></div>
+</td>
+</tr>
+</tbody>
+</table>
+</div></text>
+                        </epf>
+                        <control-23>
+                            <text xmlns:xxbl="http://orbeon.org/oxf/xml/xbl" xmlns:xbl="http://www.w3.org/ns/xbl" xmlns:p="http://www.orbeon.com/oxf/pipeline"><div>
+<table class="fr-tinymce-table" dir="ltr" cellspacing="0" cellpadding="0" data-sheets-root="1" data-sheets-baot="1"><colgroup span="1"><col span="1" width="101"><col span="1" width="32"><col span="1" width="66"><col span="1" width="22"><col span="1" width="88"></colgroup>
+<tbody>
+<tr>
+<td colspan="5" rowspan="1"><span class="font6">7.-Trabajos con Explosivos<br>8.-Operación de Equipos<br>9.-Falla de Terreno y Estructura<br>10.-Espacios Confinados<br>11.-Conducción Vehículos Livianos<br>12.-Alm y manejo de Sust. Peligrosas<br>13.- Aislamiento y bloqueo</span></td>
+</tr>
+</tbody>
+</table>
+</div></text>
+                        </control-23>
+                        <titulo2>
+                            <text><div>
+<table class="fr-tinymce-table" dir="ltr" cellspacing="0" cellpadding="0" data-sheets-root="1" data-sheets-baot="1"><colgroup span="1"><col span="1" width="80"><col span="1" width="298"><col span="1" width="66"><col span="1" width="101"><col span="1" width="32"><col span="1" width="66"><col span="1" width="22"><col span="1" width="88"></colgroup>
+<tbody>
+<tr>
+<td colspan="8" rowspan="1"><span style="font-size: 10pt;"><strong>Seleccione los EPF que apliquen a la tarea</strong></span></td>
+</tr>
+</tbody>
+</table>
+</div></text>
+                        </titulo2>
+                        <control-21>
+                            <label/>
+                            <hint/>
+                        </control-21>
+                        <control-19>
+                            <label/>
+                            <hint/>
+                        </control-19>
+                        <control-18>
+                            <label/>
+                            <hint/>
+                        </control-18>
+                        <control-11>
+                            <label/>
+                            <hint/>
+                        </control-11>
+                        <control-10>
+                            <label/>
+                            <hint/>
+                        </control-10>
+                        <control-17>
+                            <label/>
+                            <hint/>
+                        </control-17>
+                        <control-16>
+                            <label/>
+                            <hint/>
+                        </control-16>
+                        <control-2>
+                            <label/>
+                            <hint/>
+                        </control-2>
+                        <control-7>
+                            <label/>
+                            <hint/>
+                        </control-7>
+                        <control-12>
+                            <label/>
+                            <hint/>
+                        </control-12>
+                        <control-3>
+                            <label/>
+                            <hint/>
+                        </control-3>
+                        <control-13>
+                            <label/>
+                            <hint/>
+                        </control-13>
+                        <control-4>
+                            <label/>
+                            <hint/>
+                        </control-4>
+                        <control-15>
+                            <label/>
+                            <hint/>
+                        </control-15>
+                        <control-14>
+                            <label/>
+                            <hint/>
+                        </control-14>
+                        <control-8>
+                            <label/>
+                            <hint/>
+                        </control-8>
+                        <control-9>
+                            <label/>
+                            <hint/>
+                        </control-9>
+                        <control-5>
+                            <label/>
+                            <hint/>
+                        </control-5>
+                        <control-20>
+                            <label/>
+                            <hint/>
+                        </control-20>
+                        <epp_obli>
+                            <label>EPP Obligatorios</label>
+                            <hint/>
+                        </epp_obli>
+                        <epp_especifico>
+                            <label>Especifico</label>
+                            <hint/>
+                        </epp_especifico>
+                        <nombre>
+                            <label>NOMBRE</label>
+                            <hint/>
+                        </nombre>
+                        <firma>
+                            <label>FIRMA</label>
+                            <hint/>
+                        </firma>
+                        <titulo>
+                            <text><div>
+<table class="fr-tinymce-table" dir="ltr" cellspacing="0" cellpadding="0" data-sheets-root="1" data-sheets-baot="1"><colgroup span="1"><col span="1" width="298"><col span="1" width="66"><col span="1" width="101"><col span="1" width="32"><col span="1" width="66"><col span="1" width="22"><col span="1" width="88"></colgroup>
+<tbody>
+<tr>
+<td colspan="7" rowspan="1"><span style="font-size: 10pt; color: rgb(52, 73, 94);"><strong>Responsables del trabajo</strong></span></td>
+</tr>
+</tbody>
+</table>
+</div></text>
+                        </titulo>
+                        <control-1>
+                            <label/>
+                            <hint/>
+                        </control-1>
+                        <estado_equipo>
+                            <label>Estado del equipo</label>
+                            <hint/>
+                            <item>
+                                <label>En funcionamiento</label>
+                                <hint/>
+                                <value>1</value>
+                            </item>
+                            <item>
+                                <label>Detenido</label>
+                                <hint/>
+                                <value>2</value>
+                            </item>
+                        </estado_equipo>
+                        <personas>
+                            <label>Cantidad Personas</label>
+                            <hint/>
+                        </personas>
+                        <tiempo_ejecucion>
+                            <label>Tiempo de Ejecución (hrs)</label>
+                            <hint/>
+                        </tiempo_ejecucion>
+                        <tiempo_traslado>
+                            <label>Tiempo de Traslado (min)</label>
+                            <hint/>
+                        </tiempo_traslado>
+                        <area>
+                            <label>Area</label>
+                            <hint/>
+                        </area>
+                        <especialidad>
+                            <label>Especialidad</label>
+                            <hint/>
+                        </especialidad>
+                        <orden_trabajo>
+                            <label>Orden de trabajo N°</label>
+                            <hint/>
+                        </orden_trabajo>
+                        <fecha>
+                            <label>Fecha:</label>
+                            <hint/>
+                        </fecha>
+                        <logo>
+                            <label/>
+                            <hint/>
+                        </logo>
+                        <pauta>
+                            <text><div> </div>
+<div><span style="font-size: 12pt;"><strong>       Pauta de Mantenimiento - Compañía Minera del Pacifico</strong></span></div>
+<div> </div>
+<div> </div>
+<div style="padding-left: 80px;"><strong>          <span style="font-size: 10pt;">MANPREV_ELE_MP12_TM_ED_1</span></strong></div></text>
+                        </pauta>
+                        <revision>
+                            <text><div><span data-sheets-root="1">Rev. 01<br>19-08-2022</span></div></text>
+                        </revision>
+                        <cabecera>
+                            <label>Cabecera</label>
+                        </cabecera>
+                        <seguridad>
+                            <label>Seguridad</label>
+                        </seguridad>
+                        <section-1>
+                            <label>Tareas</label>
+                            <help/>
+                        </section-1>
+                        
+                    </resource>
+                </resources>
+            </xf:instance>
+            <xf:instance xxf:readonly="true" xxf:exclude-result-prefixes="#all" id="tabla_firmas-template"><tabla_firmas-iteration><nombre/><firma/></tabla_firmas-iteration></xf:instance>
+            <xf:instance xxf:readonly="true" xxf:exclude-result-prefixes="#all" id="tabla_tareas-template"><tabla_tareas-iteration><tiempo/><falla_fun/><equipo/><control-26/><componente/><act_mtto/><limite/><observaciones/></tabla_tareas-iteration></xf:instance>
+            <xf:instance xxf:readonly="true" xxf:exclude-result-prefixes="#all" id="tabla_insumos-template"><tabla_insumos-iteration><id/><cantidad/><insumos_repuestos/></tabla_insumos-iteration></xf:instance>
+
+        </xf:model>
+    </xh:head>
+    <xh:body>
+       
+    </xh:body>
+</xh:html>
