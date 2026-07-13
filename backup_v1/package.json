@@ -1,0 +1,30 @@
+{
+  "dependencies": {
+    "adm-zip": "^0.5.16",
+    "electron": "^36.4.0",
+    "electron-updater": "^6.6.2",
+    "exceljs": "^4.4.0",
+    "xml-js": "^1.6.11"
+  },
+  "name": "TransformacionMasiva",
+  "version": "1.0.0",
+  "main": "main.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron-builder": "^26.0.12",
+    "electron-reload": "^2.0.0-alpha.1"
+  },
+  "build": {
+    "appId": "com.tuempresa.tuapp",
+    "publish": [
+      {
+        "provider": "generic",
+        "url": "https://tuservidor.com/actualizaciones/"
+      }
+    ]
+  }
+}
